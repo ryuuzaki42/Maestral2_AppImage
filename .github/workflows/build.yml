@@ -46,6 +46,7 @@ jobs:
     - name: Install Maestral and update pip
       run: |
         set -x
+        version=$(grep -o "Maestral2:.*" README.md | cut -d ' ' -f2)
         cd squashfs-root/opt/python3*/bin/
         pwd; ls -lah
 
@@ -56,17 +57,18 @@ jobs:
         ./pip3.* install pyqt6==6.9.1
 
         #./pip3 install --upgrade 'maestral[gui]'
-        wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v2.0.0.tar.gz
-        tar -xvf v2.0.0.tar.gz
-        cd maestral2-2*/
+        wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
+        tar -xvf v${version}.tar.gz
+        rm v${version}.tar.gz
+        cd maestral2-${version}/
         ../pip3.* install .
 
     - name: Make AppImage
       run: |
         set -x
-        tag=3 #1
-        version=$(grep -o "Maestral:.*" README.md | cut -d ' ' -f2)
-        echo "Maestral version: $version - Tag: $tag"
+        tag=1 #1
+        version=$(grep -o "Maestral2:.*" README.md | cut -d ' ' -f2)
+        echo "Maestral2 version: $version - Tag: $tag"
 
         cd squashfs-root/
         pwd; ls -lah
