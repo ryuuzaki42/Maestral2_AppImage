@@ -51,7 +51,7 @@ jobs:
 
         # PyQt6 - version above 6.9.1 do not install with GLIBC 2.33
         # https://pypi.org/project/PyQt6/#history
-        #./pip3.* install pyqt6==6.9.1
+        ./pip3.* install pyqt6==6.9.1
 
         wget -q https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
         tar -xvf v${version}.tar.gz
@@ -70,11 +70,7 @@ jobs:
 
         cd squashfs-root/
         pwd; ls -lah
-        #rm -v python.png python*.desktop .DirIcon AppRun
-        rm -v python.png .DirIcon AppRun
-
-        mv python*.desktop Maestral2.desktop
-        sed -i 's/Name=python3.14.9/Name=Maestral2/' Maestral2.desktop
+        rm -v python.png python*.desktop .DirIcon AppRun
 
         ## Add libxcb-cursor from Ubuntu
         cd usr/
@@ -88,7 +84,8 @@ jobs:
         ln -s opt/python3.*/share/icons/hicolor/512x512/apps/maestral.png maestral.png
 
         #find . | grep ".desktop"
-        #ln -s opt/python3*/share/applications/maestral.desktop Maestral2.desktop
+        ln -s opt/python3.*/share/applications/maestral.desktop Maestral2.desktop
+        sed -i 's/Name = Maestral/Name = Maestral2/' Maestral2.desktop
         cat Maestral2.desktop
         pwd; ls -lah
 
