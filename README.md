@@ -1,12 +1,12 @@
 
-# Maestral_AppImage
+# Maestral2_AppImage
 
 Maestral is a lightweight Dropbox client
 
-https://maestral.app/
+https://github.com/agent-smith-architect/maestral2
 
-## Repository: https://github.com/ryuuzaki42/Maestral_AppImage
-    Maestral: 2.0.0
+## Repository: https://github.com/ryuuzaki42/Maestral2_AppImage
+    Maestral2: 2.0.0
 
 ## The main project was archived on 2026-07-28
 The message in the repository: https://github.com/samschott/maestral#archived
@@ -30,4 +30,4 @@ https://github.com/samschott/maestral
 https://pypi.org/project/maestral/
 
 ---
-https://github.com/samschott/maestral/tags
+https://github.com/agent-smith-architect/maestral2/tags
