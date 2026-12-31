@@ -43,7 +43,7 @@ jobs:
         ./"$fileName" --appimage-extract
         pwd; ls -lah
 
-    - name: Install Maestral and update pip
+    - name: Install Maestral2 and update pip
       run: |
         set -x
         version=$(grep -o "Maestral2:.*" README.md | cut -d ' ' -f2)
@@ -61,12 +61,11 @@ jobs:
         tar -xvf v${version}.tar.gz
         rm v${version}.tar.gz
         cd maestral2-${version}/
-        ../pip3.* install .
-        ../pip3.* install .
+        #../pip3.* install .
 
         #./pip3 install --upgrade 'maestral[gui]'
         #../pip3 install --upgrade 'maestral2[gui]'
-        ../pip3 install --upgrade . '[gui]'
+        ../pip3 install --upgrade  '.[gui]'
 
         #pip install --upgrade --force-reinstall "git+https://github.com/agent-smith-architect/maestral2.git@v${version}"
 
