@@ -74,6 +74,7 @@ jobs:
         rm -v python.png .DirIcon AppRun
 
         mv python*.desktop Maestral.desktop
+        sed -i 's/Name=python3.14.9/Name=Maestral2/' Maestral.desktop
 
         ## Add libxcb-cursor from Ubuntu
         cd usr/
