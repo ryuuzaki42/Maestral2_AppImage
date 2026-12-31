@@ -6,7 +6,7 @@ Maestral is a lightweight Dropbox client
 https://maestral.app/
 
 ## Repository: https://github.com/ryuuzaki42/Maestral_AppImage
-    Maestral: 1.9.6
+    Maestral: 2.0.0
 
 ## The main project was archived on 2026-07-28
 The message in the repository: https://github.com/samschott/maestral#archived
