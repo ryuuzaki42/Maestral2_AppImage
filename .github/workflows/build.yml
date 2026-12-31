@@ -62,7 +62,7 @@ jobs:
         ../pip3 install --upgrade  '.[gui]'
 
         cd ../
-        maestral2-${version}/
+        rm -r maestral2-${version}/
 
     - name: Make AppImage
       run: |
