@@ -57,11 +57,12 @@ jobs:
         ./pip3.* install pyqt6==6.9.1
 
         #./pip3 install --upgrade 'maestral[gui]'
-        wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
-        tar -xvf v${version}.tar.gz
-        rm v${version}.tar.gz
-        cd maestral2-${version}/
-        ../pip3.* install .
+        #wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
+        #tar -xvf v${version}.tar.gz
+        #rm v${version}.tar.gz
+        #cd maestral2-${version}/
+        #../pip3.* install .
+        pip install --upgrade --force-reinstall "git+https://github.com/agent-smith-architect/maestral2.git@v${version}"
 
     - name: Make AppImage
       run: |
