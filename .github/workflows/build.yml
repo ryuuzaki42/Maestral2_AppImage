@@ -34,7 +34,7 @@ jobs:
         #wget -q https://github.com/niess/python-appimage/releases/download/python3.12/python3.12.3-cp312-cp312-manylinux_2_28_x86_64.AppImage
         #wget -q https://github.com/ryuuzaki42/Python_to_make_AppImage/releases/download/06/python3.13.3-cp313-cp313-manylinux2014_x86_64.AppImage
 
-        # Test python 3.14 - python3.14: bad interpreter: No such file or directory - Need to update python3 PATH - commit 30c6b22
+        # Test python 3.14 - python3.14: bad interpreter: No such file or directory - Need to update python3 PATH - commit https://github.com/ryuuzaki42/FFsubsync_AppImage/commit/30c6b22669ba0605605b2f3f4dad9472ad48e53f
         #wget -q https://github.com/niess/python-appimage/releases/download/python3.14/python3.14.9-cp314-cp314-manylinux2014_x86_64.AppImage
         wget -q https://github.com/ryuuzaki42/Python_to_make_AppImage/releases/download/08/python3.14.9-cp314-cp314-manylinux2014_x86_64.AppImage
 
