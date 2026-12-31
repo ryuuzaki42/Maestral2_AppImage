@@ -6,7 +6,7 @@ Maestral2 is an actively maintained fork and continuation of Maestral, https://g
 https://agent-smith-architect.github.io/maestral2/
 
 ## Repository: https://github.com/ryuuzaki42/Maestral2_AppImage
-    Maestral2: 2.1.0
+    Maestral2: 2.1.1
 
 ## Run
 ```
