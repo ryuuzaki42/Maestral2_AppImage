@@ -94,7 +94,6 @@ jobs:
 
         echo '#!/bin/bash
         HERE="$(dirname "$(readlink -f "${0}")")"
-        #cd "$HERE"/opt/python3*/bin/
 
         if [ ! -f /usr/lib/x86_64-linux-gnu/libxcb-cursor.so.0 ] && [ ! -f /usr/lib64/libxcb-cursor.so.0 ]; then # Check if has libxcb-cursor
             export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HERE/usr/libxcb-cursor/
@@ -113,7 +112,7 @@ jobs:
         ARCH=x86_64 VERSION="${version}-${tag}_JB" ./appimagetool-x86_64.AppImage squashfs-root/
         pwd; ls -lah
 
-        fileName=$(ls Maestral*.AppImage)
+        fileName=$(ls Maestral2*.AppImage)
         echo "fileName: $fileName"
         md5sum "$fileName" > "${fileName}.md5"
         pwd; ls -lah
