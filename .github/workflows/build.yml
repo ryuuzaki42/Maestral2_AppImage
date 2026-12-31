@@ -124,8 +124,8 @@ jobs:
       env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
-          file: "Maestral*.AppImage; Maestral*.zsync; Maestral*.md5"
+          file: "Maestral2*.AppImage; Maestral2*.zsync; Maestral2*.md5"
           #overwrite: true
           verbose: true
           draft: false
-          default_release_name: "Maestral V in AppImage"
+          default_release_name: "Maestral2 V in AppImage"
