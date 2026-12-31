@@ -70,7 +70,10 @@ jobs:
 
         cd squashfs-root/
         pwd; ls -lah
-        rm -v python.png python*.desktop .DirIcon AppRun
+        #rm -v python.png python*.desktop .DirIcon AppRun
+        rm -v python.png .DirIcon AppRun
+
+        mv python*.desktop Maestral.desktop
 
         ## Add libxcb-cursor from Ubuntu
         cd usr/
@@ -83,8 +86,8 @@ jobs:
         #find . | grep ".png"
         ln -s opt/python3.*/share/icons/hicolor/512x512/apps/maestral.png maestral.png
 
-        find . | grep ".desktop"
-        ln -s opt/python3*/share/applications/maestral.desktop Maestral.desktop
+        #find . | grep ".desktop"
+        #ln -s opt/python3*/share/applications/maestral.desktop Maestral.desktop
         cat Maestral.desktop
         pwd; ls -lah
 
