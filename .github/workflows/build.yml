@@ -96,13 +96,13 @@ jobs:
 
         echo '#!/bin/bash
         HERE="$(dirname "$(readlink -f "${0}")")"
-        cd "$HERE"/opt/python3*/bin/
+        #cd "$HERE"/opt/python3*/bin/
 
         if [ ! -f /usr/lib/x86_64-linux-gnu/libxcb-cursor.so.0 ] && [ ! -f /usr/lib64/libxcb-cursor.so.0 ]; then # Check if has libxcb-cursor
             export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HERE/usr/libxcb-cursor/
         fi
 
-        ./maestral "$@"' > AppRun
+        "$HERE"/opt/python3.*/bin/python3.* "$HERE"/opt/python3.*/bin/maestral "$@"' > AppRun
         chmod +x AppRun
 
         cd ../
