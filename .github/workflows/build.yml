@@ -57,7 +57,7 @@ jobs:
         ./pip3.* install pyqt6==6.9.1
 
         #./pip3 install --upgrade 'maestral[gui]'
-        wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
+        wget -q https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v${version}.tar.gz
         tar -xvf v${version}.tar.gz
         rm v${version}.tar.gz
         cd maestral2-${version}/
@@ -65,8 +65,8 @@ jobs:
         ../pip3.* install .
         
         #./pip3 install --upgrade 'maestral[gui]'
-        ./pip3 install --upgrade 'maestral2[gui]'
-        ./pip3 install --upgrade . '[gui]'
+        ../pip3 install --upgrade 'maestral2[gui]'
+        ../pip3 install --upgrade . '[gui]'
 
         #pip install --upgrade --force-reinstall "git+https://github.com/agent-smith-architect/maestral2.git@v${version}"
 
