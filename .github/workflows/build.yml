@@ -49,17 +49,17 @@ jobs:
         cd squashfs-root/opt/python3*/bin/
         pwd; ls -lah
 
-        ./pip3* install --upgrade pip
+        ./pip3.* install --upgrade pip
 
         # PyQt6 - version above 6.9.1 do not install with GLIBC 2.33
         # https://pypi.org/project/PyQt6/#history
-        ./pip3 install pyqt6==6.9.1
+        ./pip3.* install pyqt6==6.9.1
 
         #./pip3 install --upgrade 'maestral[gui]'
         wget https://github.com/agent-smith-architect/maestral2/archive/refs/tags/v2.0.0.tar.gz
         tar -xvf v2.0.0.tar.gz
         cd maestral2-2*/
-        ./pip3 install .
+        ./pip3.* install .
 
     - name: Make AppImage
       run: |
