@@ -125,4 +125,4 @@ jobs:
           #overwrite: true
           verbose: true
           draft: false
-          default_release_name: "Maestral2 V in AppImage"
+          default_release_name: "Maestral2 0V in AppImage"
