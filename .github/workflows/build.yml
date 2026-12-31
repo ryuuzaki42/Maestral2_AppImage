@@ -59,7 +59,7 @@ jobs:
         cd maestral2-${version}/
 
         #../pip3.* install .
-        ../pip3 install --upgrade  '.[gui]'
+        ../pip3 install --upgrade '.[gui]'
 
         cd ../
         rm -r maestral2-${version}/
